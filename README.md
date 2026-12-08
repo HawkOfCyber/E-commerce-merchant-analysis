@@ -126,7 +126,7 @@ ecommerce-merchant-analysis/
 
 ## Tools Used
 
-Python, pandas, matplotlib, ReportLab
+Python, Sql , pandas, matplotlib, Seaboren , libraries 
 
 ## Next Steps
 
